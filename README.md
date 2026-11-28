@@ -39,3 +39,8 @@ cp -n .env.example .env
 | iOS / iPadOS 容器 | `mobile/app-shell/`，构建时设置目标后端与签名 |
 
 [投稿与隐私说明](docs/PRIVACY_AND_SUBMISSION_POLICY.md)
+
+## 维护与后续方向
+
+- 新手使用说明（前台浏览/投稿 + 后台审核）：[使用说明.md](使用说明.md)
+- 从原复旦版继承的未完成功能与未来路线：[docs/未来开发方向.md](docs/未来开发方向.md)
