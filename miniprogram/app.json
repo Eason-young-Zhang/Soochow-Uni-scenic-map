@@ -1,0 +1,22 @@
+{
+  "pages": [
+    "pages/map/map"
+  ],
+  "window": {
+    "navigationBarTitleText": "苏州大学校园物候地图",
+    "navigationBarBackgroundColor": "#fbf6ef",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#fbf6ef",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用于在地图上显示你的位置，并帮助查找最近的花点。"
+    }
+  },
+  "requiredPrivateInfos": [
+    "getLocation"
+  ],
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,19 @@
+<view class="month-filter-panel" style="border-color: {{themeColor}}; background: {{themeSoftColor}};">
+  <view class="month-meta">
+    <text class="month-label">当前查看</text>
+    <text class="month-value" style="color: {{themeStrongColor}};">{{currentMonth}}月</text>
+  </view>
+  <slider
+    class="month-slider"
+    min="1"
+    max="12"
+    step="1"
+    value="{{currentMonth}}"
+    activeColor="{{themeColor}}"
+    backgroundColor="#ded8d1"
+    block-size="24"
+    block-color="#ffffff"
+    bindchanging="handleSliderChange"
+    bindchange="handleSliderChange"
+  />
+</view>

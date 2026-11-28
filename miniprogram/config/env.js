@@ -1,0 +1,7 @@
+module.exports = {
+  API_BASE_URL: "http://127.0.0.1:3300",
+  REQUEST_TIMEOUT_MS: 12000,
+  USE_CLOUD_CONTAINER: false,
+  CLOUD_ENV_ID: "",
+  CLOUD_SERVICE_NAME: ""
+};

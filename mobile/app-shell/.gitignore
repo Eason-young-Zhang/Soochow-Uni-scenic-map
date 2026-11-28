@@ -1,0 +1,6 @@
+node_modules/
+ios/App/App/public/
+www/
+# 由 scripts/sync-web-assets.mjs 按本机地址生成，不提交
+capacitor.config.json
+.DS_Store

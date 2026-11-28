@@ -1,0 +1,37 @@
+<view class="layer-filter-panel {{collapsed ? 'collapsed' : 'expanded'}}" style="border-color: {{themeColor}}; background: {{themePanelColor}};">
+  <view class="panel-head">
+    <view>
+      <text class="route-title" style="color: {{themeStrongColor}};">花卉图层</text>
+      <text class="panel-copy">{{selectedTypes.length}} / {{types.length}} 个图层开启</text>
+    </view>
+    <view class="collapse-button" style="color: {{themeStrongColor}}; border-color: {{themeColor}}; background: {{themeSoftColor}};" bindtap="toggleCollapsed">{{collapsed ? '展开' : '折叠'}}</view>
+  </view>
+
+  <view wx:if="{{!collapsed}}" class="tag-pool">
+    <view
+      wx:for="{{types}}"
+      wx:key="typeKey"
+      class="filter-chip {{item.selected ? 'active' : ''}}"
+      style="background: {{item.chipBackground}}; border-color: {{item.chipBorderColor}}; color: {{item.chipTextColor}};"
+      data-key="{{item.typeKey}}"
+      bindtap="toggleType"
+    >
+      {{item.displayLabel || item.label}}
+    </view>
+  </view>
+
+  <scroll-view wx:else class="collapsed-strip" scroll-x enhanced show-scrollbar="{{false}}">
+    <view class="collapsed-row">
+      <view
+        wx:for="{{types}}"
+        wx:key="typeKey"
+        class="filter-chip compact {{item.selected ? 'active' : ''}}"
+        style="background: {{item.chipBackground}}; border-color: {{item.chipBorderColor}}; color: {{item.chipTextColor}};"
+        data-key="{{item.typeKey}}"
+        bindtap="toggleType"
+      >
+        {{item.displayLabel || item.label}}
+      </view>
+    </view>
+  </scroll-view>
+</view>

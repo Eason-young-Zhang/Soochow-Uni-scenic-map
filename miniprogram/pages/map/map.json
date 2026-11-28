@@ -1,0 +1,10 @@
+{
+  "navigationBarTitleText": "苏州大学校园物候地图",
+  "navigationStyle": "custom",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "flower-filter": "../../components/flower-filter/flower-filter",
+    "month-filter": "../../components/month-filter/month-filter",
+    "flower-detail-sheet": "../../components/flower-detail-sheet/flower-detail-sheet"
+  }
+}

@@ -1,0 +1,162 @@
+<view class="app-shell season-{{seasonKey}} {{layerCollapsed ? 'layer-collapsed' : 'layer-expanded'}} {{detailCollapsed ? 'info-collapsed' : 'info-expanded'}}" style="--theme-brand: {{themeColor}}; --theme-strong: {{themeStrongColor}}; --theme-accent: {{themeAccentColor}}; --theme-panel: {{themePanelColor}}; --theme-border: {{themePanelBorderColor}}; --theme-soft: {{themeSoftColor}};">
+  <view class="map-board map-workspace {{detailCollapsed ? '' : 'detail-expanded'}}">
+    <map
+      id="mainMap"
+      class="main-map-canvas"
+      longitude="{{mapCenter.longitude}}"
+      latitude="{{mapCenter.latitude}}"
+      scale="{{scale}}"
+      markers="{{markers}}"
+      show-location="{{showLocation}}"
+      bindmarkertap="handleMarkerTap"
+    />
+
+    <view class="month-filter-anchor" style="top: {{topControlPx}}px;">
+      <month-filter
+        current-month="{{currentMonth}}"
+        result-count="{{flowers.length}}"
+        theme-color="{{themeColor}}"
+        theme-strong-color="{{themeStrongColor}}"
+        theme-soft-color="{{themeSoftColor}}"
+        bind:change="handleMonthChange"
+      />
+    </view>
+
+    <view class="mobile-map-corner-actions" style="top: {{topControlPx}}px;">
+      <view class="ghost-button mobile-more-button" bindtap="openMobileMenu">更多功能</view>
+    </view>
+
+    <view class="weather-status-badge" style="top: {{weatherControlPx}}px;">
+      <text class="weather-status-title">{{weatherSummary}}</text>
+      <text class="weather-status-copy">{{weatherDetail}}</text>
+    </view>
+
+    <view class="mobile-map-bottom-actions">
+      <view class="mobile-upload-fab" bindtap="showUploadUnavailable">+</view>
+      <view class="ghost-button bottom-action" bindtap="focusNearestFlower">最近花点</view>
+      <view class="map-locate-fab" bindtap="handleLocateOrReturn">{{locateCache ? '回中心' : '定位'}}</view>
+    </view>
+
+    <view wx:if="{{loading}}" class="state-overlay state-floating" style="top: {{stateControlPx}}px;">
+      <view class="state-panel">
+        <text class="state-title">正在加载花点</text>
+        <text class="state-copy">请稍候，地图马上就绪。</text>
+      </view>
+    </view>
+
+    <view wx:if="{{errorMessage}}" class="state-overlay state-floating" style="top: {{stateControlPx}}px;">
+      <view class="state-panel">
+        <text class="state-title">数据加载失败</text>
+        <text class="state-copy">{{errorMessage}}</text>
+        <button class="primary-button compact" bindtap="retryLoad">重新加载</button>
+      </view>
+    </view>
+
+    <view wx:if="{{emptyMessage && noSourceData}}" class="state-overlay state-floating" style="top: {{stateControlPx}}px;">
+      <view class="state-panel">
+        <text class="state-title">暂无花点</text>
+        <text class="state-copy">{{emptyMessage}}</text>
+        <button class="primary-button compact" bindtap="retryLoad">刷新</button>
+      </view>
+    </view>
+
+    <view class="detail-sheet-anchor {{detailCollapsed ? 'is-collapsed' : 'is-expanded'}}">
+      <flower-detail-sheet
+        flower="{{selectedFlower}}"
+        collapsed="{{detailCollapsed}}"
+        loading="{{detailLoading}}"
+        theme-color="{{themeColor}}"
+        theme-strong-color="{{themeStrongColor}}"
+        theme-soft-color="{{themeSoftColor}}"
+        bind:toggle="toggleDetailPanel"
+        bind:preview="previewSelectedImage"
+      />
+    </view>
+
+  </view>
+
+  <view class="layer-filter-anchor {{layerCollapsed ? 'is-collapsed' : 'is-expanded'}}">
+    <flower-filter
+      types="{{filterTypes}}"
+      selected-types="{{selectedTypes}}"
+      collapsed="{{layerCollapsed}}"
+      theme-color="{{themeColor}}"
+      theme-strong-color="{{themeStrongColor}}"
+      theme-panel-color="{{themePanelColor}}"
+      theme-soft-color="{{themeSoftColor}}"
+      bind:change="handleFilterChange"
+      bind:toggle="toggleLayerPanel"
+    />
+  </view>
+
+  <view wx:if="{{mobileMenuOpen}}" class="mobile-secondary-menu">
+    <view class="mobile-secondary-backdrop" bindtap="closeMobileMenu"></view>
+    <view class="mobile-secondary-sheet" catchtap="noop">
+      <view class="mobile-secondary-head">
+        <view>
+          <text class="mobile-secondary-title">更多功能</text>
+          <text class="mobile-secondary-summary">{{sourceSummary}} · {{filterSummary}}</text>
+        </view>
+        <button class="mobile-secondary-close" bindtap="closeMobileMenu">关闭</button>
+      </view>
+      <scroll-view class="mobile-secondary-content" scroll-y enhanced show-scrollbar="{{false}}">
+        <view class="panel flower-list-panel-wrap menu-list-panel">
+          <view class="list-head">
+            <view class="list-title-copy">
+              <text class="panel-title">花点列表</text>
+              <text class="panel-summary">{{resultSummary}}</text>
+            </view>
+            <view class="view-switcher">
+              <button class="view-toggle {{listViewMode == 'list' ? 'active' : ''}}" data-mode="list" bindtap="setListViewMode">列表</button>
+              <button class="view-toggle {{listViewMode == 'grid' ? 'active' : ''}}" data-mode="grid" bindtap="setListViewMode">缩略图</button>
+            </view>
+          </view>
+
+          <view wx:if="{{emptyMessage}}" class="empty-state">
+            <text>{{emptyMessage}}</text>
+            <button class="ghost-button empty-action" bindtap="resetFilters">恢复默认筛选</button>
+          </view>
+
+          <view wx:else class="flower-list-panel {{listViewMode == 'grid' ? 'view-grid' : 'view-list'}}">
+            <view
+              wx:for="{{flowers}}"
+              wx:key="id"
+              class="flower-card {{item.id == activeId ? 'active' : ''}}"
+              data-id="{{item.id}}"
+              bindtap="handleCardTap"
+            >
+              <view class="flower-card-main">
+                <view class="flower-card-title-row">
+                  <view class="flower-dot" style="background: {{item.markerColor}};"></view>
+                  <text class="flower-card-title">{{item.name}}</text>
+                </view>
+                <text class="flower-card-line">{{item.typeLabel}} · {{item.status}} · {{item.monthText}}</text>
+                <text class="flower-card-line muted">{{item.locationText}}</text>
+                <view class="badge-row">
+                  <text class="meta-badge">{{item.sourceText}}</text>
+                  <text class="meta-badge">{{item.freshnessText}}</text>
+                </view>
+              </view>
+              <image
+                wx:if="{{item.primaryImage}}"
+                class="summary-media"
+                src="{{item.primaryImage}}"
+                mode="aspectFill"
+                data-id="{{item.id}}"
+                catchtap="previewCardImage"
+              />
+              <view wx:else class="summary-media fallback">
+                <text>暂无图片</text>
+              </view>
+            </view>
+          </view>
+        </view>
+
+        <view class="menu-placeholder">
+          <text class="menu-placeholder-title">后续功能</text>
+          <text class="menu-placeholder-copy">投稿会在后续阶段补充；路线规划暂不启用，当前阶段先保留普通用户浏览和天气摘要。</text>
+        </view>
+      </scroll-view>
+    </view>
+  </view>
+</view>

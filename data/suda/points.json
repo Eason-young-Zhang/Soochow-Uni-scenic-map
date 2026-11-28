@@ -1,0 +1,429 @@
+{
+ "source": "天赐庄秋景海报（5 种具名树种、17 条记录，DSH 逐字抄录）",
+ "coordinateSystem": "GCJ-02（高德）",
+ "verifiedCount": 15,
+ "pendingCount": 2,
+ "processedAt": "2026-11-28T18:07:59.404Z",
+ "types": [
+  {
+   "key": "ginkgo",
+   "label": "银杏",
+   "color": "#d9a53f",
+   "aliases": [
+    "白果",
+    "公孙树"
+   ]
+  },
+  {
+   "key": "maple",
+   "label": "鸡爪槭",
+   "color": "#c0392b",
+   "aliases": [
+    "红枫",
+    "枫叶"
+   ]
+  },
+  {
+   "key": "dawn_redwood",
+   "label": "水杉",
+   "color": "#b5651d",
+   "aliases": [
+    "落羽杉"
+   ]
+  },
+  {
+   "key": "ivy",
+   "label": "地锦",
+   "color": "#a33a4a",
+   "aliases": [
+    "爬山虎"
+   ]
+  },
+  {
+   "key": "zelkova",
+   "label": "榉树",
+   "color": "#c98a2e",
+   "aliases": [
+    "大叶榉"
+   ]
+  }
+ ],
+ "points": [
+  {
+   "id": "suda-01",
+   "species": "ginkgo",
+   "speciesLabel": "银杏",
+   "name": "银杏 · 情人坡西侧",
+   "locationText": "天赐庄·情人坡西侧",
+   "lng": 120.641,
+   "lat": 31.3042,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "pending",
+   "note": "原图称“情人坡西侧”，底图未检索到同名地标；当前坐标为图书馆西侧草坪的近似位置，待专人现场标注。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-02",
+   "species": "ginkgo",
+   "speciesLabel": "银杏",
+   "name": "银杏 · 钟楼北侧",
+   "locationText": "天赐庄·钟楼北侧",
+   "lng": 120.641234,
+   "lat": 31.30265,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "钟楼 POI 向北约 40m。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-03",
+   "species": "ginkgo",
+   "speciesLabel": "银杏",
+   "name": "银杏 · 电子信息楼东侧",
+   "locationText": "天赐庄·电子信息楼东侧",
+   "lng": 120.63968,
+   "lat": 31.303375,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "高德“天赐庄校区电子信息学院”向东约 40m。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-04",
+   "species": "ginkgo",
+   "speciesLabel": "银杏",
+   "name": "银杏 · 逸夫楼西侧",
+   "locationText": "天赐庄·逸夫楼西侧",
+   "lng": 120.63995,
+   "lat": 31.303972,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "逸夫楼 POI 向西约 40m。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-05",
+   "species": "maple",
+   "speciesLabel": "鸡爪槭",
+   "name": "鸡爪槭 · 绿波楼附近",
+   "locationText": "天赐庄·绿波楼附近",
+   "lng": 120.6408,
+   "lat": 31.3046,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "pending",
+   "note": "“绿波楼”未在底图检索到，暂置本部中部待核实。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-06",
+   "species": "maple",
+   "speciesLabel": "鸡爪槭",
+   "name": "鸡爪槭 · 览秀楼东侧",
+   "locationText": "天赐庄·览秀楼东侧",
+   "lng": 120.64076,
+   "lat": 31.302569,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "览秀楼 POI 向东约 40m；图面写作“览秀楼”，清单作“揽秀楼”。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-07",
+   "species": "maple",
+   "speciesLabel": "鸡爪槭",
+   "name": "鸡爪槭 · 钟楼北侧",
+   "locationText": "天赐庄·钟楼北侧",
+   "lng": 120.641234,
+   "lat": 31.30275,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "钟楼 POI 向北约 50m（与银杏点错开）。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-08",
+   "species": "maple",
+   "speciesLabel": "鸡爪槭",
+   "name": "鸡爪槭 · 维格堂东侧",
+   "locationText": "天赐庄·维格堂东侧",
+   "lng": 120.64127,
+   "lat": 31.301404,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "维格堂 POI 向东约 40m。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-09",
+   "species": "dawn_redwood",
+   "speciesLabel": "水杉",
+   "name": "水杉 · 子实堂附近",
+   "locationText": "天赐庄·子实堂附近",
+   "lng": 120.641824,
+   "lat": 31.301684,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "子实堂 POI 位置。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-10",
+   "species": "dawn_redwood",
+   "speciesLabel": "水杉",
+   "name": "水杉 · 排球场附近",
+   "locationText": "天赐庄·排球场附近",
+   "lng": 120.641775,
+   "lat": 31.302425,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "高德“户外排球场” POI 位置。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-11",
+   "species": "dawn_redwood",
+   "speciesLabel": "水杉",
+   "name": "水杉 · 尊师轩附近",
+   "locationText": "天赐庄·尊师轩附近",
+   "lng": 120.642545,
+   "lat": 31.303016,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "尊师轩 POI 位置。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-12",
+   "species": "dawn_redwood",
+   "speciesLabel": "水杉",
+   "name": "水杉 · 怡远楼附近",
+   "locationText": "天赐庄·怡远楼附近",
+   "lng": 120.63982,
+   "lat": 31.306143,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "怡远楼 POI 位置。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-13",
+   "species": "ivy",
+   "speciesLabel": "地锦",
+   "name": "地锦 · 子实堂附近",
+   "locationText": "天赐庄·子实堂附近",
+   "lng": 120.641874,
+   "lat": 31.301684,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "与同址水杉点错开约 5m（原图两种地点完全重复，位置无法进一步区分）。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-14",
+   "species": "ivy",
+   "speciesLabel": "地锦",
+   "name": "地锦 · 排球场附近",
+   "locationText": "天赐庄·排球场附近",
+   "lng": 120.641825,
+   "lat": 31.302425,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "与同址水杉点错开约 5m。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-15",
+   "species": "ivy",
+   "speciesLabel": "地锦",
+   "name": "地锦 · 尊师轩附近",
+   "locationText": "天赐庄·尊师轩附近",
+   "lng": 120.642595,
+   "lat": 31.303016,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "与同址水杉点错开约 5m。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-16",
+   "species": "ivy",
+   "speciesLabel": "地锦",
+   "name": "地锦 · 怡远楼附近",
+   "locationText": "天赐庄·怡远楼附近",
+   "lng": 120.63987,
+   "lat": 31.306143,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "与同址水杉点错开约 5m。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  },
+  {
+   "id": "suda-17",
+   "species": "zelkova",
+   "speciesLabel": "榉树",
+   "name": "榉树 · 红楼会议中心附近",
+   "locationText": "天赐庄·红楼会议中心附近",
+   "lng": 120.641468,
+   "lat": 31.303771,
+   "status": "观赏中",
+   "period": "10–12 月 · 观赏期",
+   "months": [
+    10,
+    11,
+    12
+   ],
+   "bloomDays": 60,
+   "confidence": "verified",
+   "note": "红楼会议中心 POI 位置；原图该处被引线遮挡，文字部分可辨。",
+   "image": "",
+   "source": "天赐庄秋景海报（用户 2026-11 提供）",
+   "imageNote": "无占位照片：待专人现场拍摄后上传"
+  }
+ ],
+ "imagesRemovedAt": "2026-11-28T18:12:06.593Z",
+ "imagePolicy": "不使用旧项目 TestPic 测试照；花点默认无图，前端显示“当前条目暂无图片”，后续由审核/后台补真实照片。"
+}

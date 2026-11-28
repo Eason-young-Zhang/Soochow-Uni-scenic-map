@@ -1,0 +1,67 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Env
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Runtime data
+server/node_modules/
+server/uploads/
+server/data/*.db
+server/data/*.db-journal
+server/data/*.db-shm
+server/data/*.db-wal
+server/data/*.sqlite
+server/data/*.sqlite3
+server/tmp-*
+versions/*/server/node_modules/
+versions/*/server/uploads/
+versions/*/server/logs/
+versions/*/server/.env
+
+# Logs
+*.log
+npm-debug.log*
+server/logs/
+
+# Temp check files
+__front_check__.js
+__admin_check__.js
+
+# Misc
+*.tmp
+
+# WeChat DevTools local settings
+miniprogram/project.private.config.json
+
+# Local audit, backup and dependency artifacts
+/backups/
+/artifacts/
+node_modules/
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# local agent sync log (never commit)
+docs/AGENT_SYNC.md
+
+# local-only: 原图与本地凭据
+data/suda/source/
+deploy/LOCAL-CREDENTIALS.txt
+
+# local deploy runtime
+deploy/logs/
+deploy/tunnel-url.txt
+deploy/*.pid
+
+# 用户视觉系统原件（本地保存；网页用到的校标请复制到前端 assets 后再提交）
+/QR&Logo/

@@ -1,0 +1,78 @@
+<view class="flower-detail-panel {{collapsed ? 'is-collapsed' : 'is-expanded'}} {{flower ? 'has-flower' : 'is-empty'}}" style="border-color: {{themeColor}};">
+  <view class="detail-head">
+    <view class="detail-title-wrap">
+      <text class="detail-title">{{flower ? flower.name : '选择一个花点开始查看'}}</text>
+      <text class="detail-subtitle">{{flower ? flower.typeLabel + ' · ' + flower.locationText : '点击地图 marker、花点卡片，或使用“最近花点”快速聚焦。'}}</text>
+    </view>
+    <view class="detail-collapse" style="color: {{themeStrongColor}}; background: {{themeSoftColor}};" bindtap="toggle">{{collapsed ? '展开说明' : '收起说明'}}</view>
+  </view>
+
+  <view wx:if="{{!collapsed && !flower}}" class="detail-body empty-detail-body">
+    <text class="empty-detail-copy">这里会显示花卉位置、花期、投稿来源和图片预览。地图、侧边卡片与详情面板会保持同一选择状态。</text>
+    <text class="empty-detail-copy strong">交互说明：点击地图 marker、花点卡片，或使用“最近花点”快速聚焦。</text>
+    <text class="empty-detail-copy strong">投稿说明：用户上传点位支持 EXIF / 浏览器定位 / 地图中心兜底，正式花点的修改统一在后台完成。</text>
+  </view>
+
+  <view wx:if="{{!collapsed && flower}}" class="detail-body">
+    <scroll-view wx:if="{{flower.imageUrls.length}}" class="detail-gallery" scroll-x enhanced show-scrollbar="{{false}}">
+      <view class="gallery-row">
+        <image
+          wx:for="{{flower.imageUrls}}"
+          wx:key="*this"
+          class="detail-image"
+          src="{{item}}"
+          mode="aspectFill"
+          data-index="{{index}}"
+          bindtap="previewImage"
+        />
+      </view>
+    </scroll-view>
+
+    <view wx:else class="detail-image-fallback">暂无图片</view>
+
+    <view class="detail-confidence">
+      <text class="detail-tag">{{flower.sourceText}}</text>
+      <text class="detail-tag">{{flower.freshnessText}}</text>
+      <text class="detail-tag">{{flower.locationSourceText}}</text>
+    </view>
+
+    <view class="detail-grid">
+      <view class="detail-item">
+        <text class="detail-label">花期</text>
+        <text>{{flower.period}}</text>
+      </view>
+      <view class="detail-item">
+        <text class="detail-label">状态</text>
+        <text>{{flower.status}}</text>
+      </view>
+      <view class="detail-item">
+        <text class="detail-label">月份</text>
+        <text>{{flower.monthText}}</text>
+      </view>
+      <view class="detail-item">
+        <text class="detail-label">记录</text>
+        <text>{{flower.recordTimeText}}</text>
+      </view>
+      <view class="detail-item">
+        <text class="detail-label">预测</text>
+        <text>{{flower.phenologyText}}</text>
+      </view>
+      <view class="detail-item">
+        <text class="detail-label">预演花期</text>
+        <text>{{flower.phenologyTimelineText}}</text>
+      </view>
+    </view>
+
+    <view wx:if="{{flower.phenologyForecastText}}" class="detail-callout">
+      <text class="detail-label">未来 7 天</text>
+      <text>{{flower.phenologyForecastText}}</text>
+    </view>
+
+    <view class="detail-tags">
+      <text wx:for="{{flower.displayTags}}" wx:key="*this" class="detail-tag">{{item}}</text>
+    </view>
+
+    <text class="detail-note">{{flower.note}}</text>
+    <text wx:if="{{loading}}" class="inline-loading">正在补充详情...</text>
+  </view>
+</view>

@@ -1,0 +1,42 @@
+.month-filter-panel {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 12rpx;
+  min-height: 66rpx;
+  padding: 0 16rpx;
+  border-radius: 24rpx;
+  border: 1rpx solid rgba(132, 91, 74, 0.12);
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 12rpx 28rpx rgba(56, 34, 19, 0.12);
+  backdrop-filter: blur(16px);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.month-meta {
+  display: flex;
+  align-items: baseline;
+  gap: 8rpx;
+  min-width: 112rpx;
+}
+
+.month-label,
+.month-value {
+  color: #7d6a61;
+  font-size: 21rpx;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.month-value {
+  color: #8b4760;
+  font-size: 27rpx;
+}
+
+.month-slider {
+  min-width: 0;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
